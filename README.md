@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/compose-wear-tiles/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/compose-wear-tiles/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/compose-wear-tiles"><img src="https://jitpack.io/v/halilozel1903/compose-wear-tiles.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
-  <img src="https://img.shields.io/badge/Wear%20Tiles-1.5-4285F4?logo=android&logoColor=white" alt="Wear Tiles 1.5">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
+  <img src="https://img.shields.io/badge/Wear%20Tiles-1.5-4285F4?logo=android&logoColor=white" alt="Wear Tiles 1.6">
   <img src="https://img.shields.io/badge/ProtoLayout%20Material%203-1.3-4285F4" alt="ProtoLayout Material 3 1.3">
   <img src="https://img.shields.io/badge/minSdk-30-3DDC84?logo=android&logoColor=white" alt="minSdk 30">
   <img src="https://img.shields.io/badge/platform-Wear%20OS-3DDC84?logo=wearos&logoColor=white" alt="Wear OS">
@@ -72,15 +72,15 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.compose-wear-tiles:compose-wear-tiles:1.0.0")
+    implementation("com.github.halilozel1903.compose-wear-tiles:compose-wear-tiles:1.1.0")
     // Android Studio tile previews:
-    debugImplementation("androidx.wear.tiles:tiles-tooling:1.5.0")
+    debugImplementation("androidx.wear.tiles:tiles-tooling:1.6.2")
     // Pure Kotlin models, refresh rules and formatting only (for JVM modules):
-    // implementation("com.github.halilozel1903.compose-wear-tiles:compose-wear-tiles-core:1.0.0")
+    // implementation("com.github.halilozel1903.compose-wear-tiles:compose-wear-tiles-core:1.1.0")
 }
 ```
 
-The library brings `androidx.wear.tiles:tiles` 1.5.0, `androidx.wear.protolayout:protolayout`, `protolayout-expression` and `protolayout-material3` 1.3.0, `tiles-tooling-preview` 1.5.0 and `kotlinx-coroutines-android` as `api` dependencies and needs `minSdk` 30 (Wear OS 3).
+The library brings `androidx.wear.tiles:tiles` 1.6.2, `androidx.wear.protolayout:protolayout`, `protolayout-expression` and `protolayout-material3` 1.4.2, `tiles-tooling-preview` 1.6.2 and `kotlinx-coroutines-android` as `api` dependencies and needs `minSdk` 30 (Wear OS 3).
 
 > The build is also set up for Maven Central (`io.github.halilozel1903:compose-wear-tiles`) via the vanniktech publish plugin.
 
@@ -270,9 +270,20 @@ To see the real tiles, install the sample on a watch or emulator, long press the
 | `tiles` | Android: `SimpleTileService`, the ProtoLayout Material 3 layouts, actions, rendering, update requests and previews. Published as `compose-wear-tiles` |
 | `sample` | Trailmate with its four tile services, the tile gallery and Android Studio previews |
 
+## Requirements
+
+- Android with `minSdk` 30 or higher
+- `compileSdk` 37.1 or higher
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Wear OS Tiles 1.5 (`tiles`, `tiles-renderer`, `tiles-tooling`) · ProtoLayout 1.3 with Material 3 · Kotlin coroutines · GitHub Actions with a Wear OS emulator
+Kotlin 2.5 · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Wear OS Tiles 1.6 (`tiles`, `tiles-renderer`, `tiles-tooling`) · ProtoLayout 1.4 with Material 3 · Kotlin coroutines · GitHub Actions with a Wear OS emulator
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
