@@ -6,8 +6,8 @@
   <a href="https://github.com/halilozel1903/compose-wear-tiles/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/compose-wear-tiles/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/compose-wear-tiles"><img src="https://jitpack.io/v/halilozel1903/compose-wear-tiles.svg" alt="JitPack"></a>
   <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
-  <img src="https://img.shields.io/badge/Wear%20Tiles-1.5-4285F4?logo=android&logoColor=white" alt="Wear Tiles 1.6">
-  <img src="https://img.shields.io/badge/ProtoLayout%20Material%203-1.3-4285F4" alt="ProtoLayout Material 3 1.3">
+  <img src="https://img.shields.io/badge/Wear%20Tiles-1.6-4285F4?logo=android&logoColor=white" alt="Wear Tiles 1.6">
+  <img src="https://img.shields.io/badge/ProtoLayout%20Material%203-1.4-4285F4" alt="ProtoLayout Material 3 1.4">
   <img src="https://img.shields.io/badge/minSdk-30-3DDC84?logo=android&logoColor=white" alt="minSdk 30">
   <img src="https://img.shields.io/badge/platform-Wear%20OS-3DDC84?logo=wearos&logoColor=white" alt="Wear OS">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -273,7 +273,7 @@ To see the real tiles, install the sample on a watch or emulator, long press the
 ## Requirements
 
 - Android with `minSdk` 30 or higher
-- `compileSdk` 37.1 or higher
+- `compileSdk` 37.2 or higher
 - For the pure Kotlin module: any JVM or Android project on Java 17
 - To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
 
